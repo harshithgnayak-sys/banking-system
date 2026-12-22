@@ -1,3 +1,19 @@
+pin = "1234"
+tries = 0
+
+while tries < 3:
+    entered = input("Enter PIN: ")
+    if entered == pin:
+        print("Login successful")
+        break
+    else:
+        tries = tries + 1
+        print("Wrong PIN")
+
+if tries == 3:
+    print("Card blocked")
+    exit()
+
 balance = 0
 
 while True:
