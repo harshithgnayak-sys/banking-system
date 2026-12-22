@@ -1,4 +1,4 @@
-[10:47 pm, 22/12/2026] NAYAK🔱: balance = 0
+balance = 0
 
 while True:
     print("\n1. Deposit  2. Withdraw  3. Balance  4. Exit")
